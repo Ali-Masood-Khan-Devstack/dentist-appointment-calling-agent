@@ -45,5 +45,5 @@ https://dentist-appointment-calling-agent.vercel.app/
 
 ## Contact
 
-👩‍💻 Developed by Ayesha Khan  
-**🔗 LinkedIn:** [(www.linkedin.com/in/ayeshajadoon)] or email at ayesha.k.jadoon@gmail.com  
+👩‍💻 Developed by Ali Masood Khan   
+email at alimasoodkhan.dev@gmail.com 
